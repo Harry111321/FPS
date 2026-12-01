@@ -273,6 +273,7 @@ GameObject:
   - component: {fileID: 8587648599615521005}
   - component: {fileID: 2541953596303343420}
   - component: {fileID: 7334616286298272442}
+  - component: {fileID: 2865731394988759988}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -518,6 +519,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   hitPoints: 100
+--- !u!114 &2865731394988759988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6336937411233460712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76ce789fc4350ee4bad52a18b3fe5cf4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeathHandler
 --- !u!1 &6576402242878638300
 GameObject:
   m_ObjectHideFlags: 0

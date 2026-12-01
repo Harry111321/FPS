@@ -11,7 +11,7 @@ public class PlayerHealth : MonoBehaviour
 
         if(hitPoints <= damage)
         {
-            print("Player died!");
+            GetComponent<DeathHandler>().ProcessDeath();
         }
     }
 }
