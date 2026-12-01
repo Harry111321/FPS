@@ -830,6 +830,7 @@ MonoBehaviour:
   muzzleFlash: {fileID: 1163170504959035005}
   hitEffect: {fileID: 0}
   hitEffectLifetime: 0.1
+  ammoText: {fileID: 0}
 --- !u!1001 &2781074234023353216
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1010,6 +1011,7 @@ MonoBehaviour:
   muzzleFlash: {fileID: 5070976833279868665}
   hitEffect: {fileID: 100010, guid: 22aa8b5a761dd9f458547ef2821cee8c, type: 3}
   hitEffectLifetime: 0.1
+  ammoText: {fileID: 0}
 --- !u!4 &4196276639635209989 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4807936623768860, guid: 509dff16c6aa1f140b647832785db7cf, type: 3}
@@ -1120,6 +1122,7 @@ MonoBehaviour:
   muzzleFlash: {fileID: 1179566061817119266}
   hitEffect: {fileID: 0}
   hitEffectLifetime: 0.1
+  ammoText: {fileID: 0}
 --- !u!114 &2775382376994516481
 MonoBehaviour:
   m_ObjectHideFlags: 0
