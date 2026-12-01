@@ -8495,6 +8495,14 @@ PrefabInstance:
       propertyPath: fpsController
       value: 
       objectReference: {fileID: 8997996947085422565}
+    - target: {fileID: 2865731394988759988, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: gameOverUI
+      value: 
+      objectReference: {fileID: 1648898913}
+    - target: {fileID: 2865731394988759988, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: gameOverUi
+      value: 
+      objectReference: {fileID: 1648898913}
     - target: {fileID: 4055251773472500550, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: m_LocalPosition.x
       value: 189.06
