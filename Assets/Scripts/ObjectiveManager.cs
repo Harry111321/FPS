@@ -5,7 +5,6 @@ public enum ObjectiveType
 {
     GasContainer,
     Painting,
-    Enemy
 }
 
 public class ObjectiveManager : MonoBehaviour
@@ -22,11 +21,20 @@ public class ObjectiveManager : MonoBehaviour
         public TextMeshProUGUI objectiveText;
     }
 
-    public Objective[] objectives;
+    [SerializeField] Objective[] objectives;
+
+    [SerializeField] GameObject victoryPanel;
+
+    bool gameWon = false;
 
     void Start()
     {
         UpdateAllObjectives();
+
+        if (victoryPanel != null)
+        {
+            victoryPanel.SetActive(false);
+        }
     }
 
     public void CompleteObjective(ObjectiveType type)
@@ -75,6 +83,9 @@ public class ObjectiveManager : MonoBehaviour
 
     void CheckAllObjectivesComplete()
     {
+        if (gameWon)
+            return;
+
         foreach (Objective objective in objectives)
         {
             if (objective.itemsCollected < objective.itemsNeeded)
@@ -83,6 +94,22 @@ public class ObjectiveManager : MonoBehaviour
             }
         }
 
-        Debug.Log("ALL OBJECTIVES COMPLETED!");
+        // All objectives completed!
+        gameWon = true;
+
+        Debug.Log("YOU WIN!");
+
+        // Display Victory UI
+        if (victoryPanel != null)
+        {
+            victoryPanel.SetActive(true);
+        }
+
+        // Pause the game
+        Time.timeScale = 0f;
+
+        // Unlock mouse cursor
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 }
