@@ -856,7 +856,7 @@ MonoBehaviour:
   shotCooldown: 0.5
   ammoType: 2
   ammo: {fileID: 0}
-  damage: 30
+  damage: 10
   muzzleFlash: {fileID: 198719912503724044, guid: 3dd9cf2e209c504448f1c4c6835675cf, type: 3}
   hitEffect: {fileID: 100010, guid: 22aa8b5a761dd9f458547ef2821cee8c, type: 3}
   hitEffectLifetime: 0.1
@@ -1113,7 +1113,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33269b2b610f4c245a712795c1927939, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 137163086107945684, guid: 509dff16c6aa1f140b647832785db7cf, type: 3}
       propertyPath: m_Enabled
@@ -1152,7 +1152,7 @@ MonoBehaviour:
   shotCooldown: 0.1
   ammoType: 0
   ammo: {fileID: 2541953596303343420}
-  damage: 10
+  damage: 20
   muzzleFlash: {fileID: 5070976833279868665}
   hitEffect: {fileID: 100010, guid: 22aa8b5a761dd9f458547ef2821cee8c, type: 3}
   hitEffectLifetime: 0.1
@@ -1240,7 +1240,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f62f7dc06bd890d4aab43b8fd635fe02, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 137430936139766180, guid: c40bc3a905313fe47b38976c4606a820, type: 3}
       propertyPath: m_Enabled
@@ -1284,10 +1284,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   FPCamera: {fileID: 0}
   range: 100
-  shotCooldown: 0.5
+  shotCooldown: 0.7
   ammoType: 1
   ammo: {fileID: 0}
-  damage: 30
+  damage: 50
   muzzleFlash: {fileID: 1179566061817119266}
   hitEffect: {fileID: 0}
   hitEffectLifetime: 0.1
