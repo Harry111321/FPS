@@ -2092,7 +2092,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &341824482
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2804,7 +2804,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -3066,7 +3066,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -3228,7 +3228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -3653,7 +3653,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -4364,7 +4364,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -7100,7 +7100,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -8969,7 +8969,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -10465,7 +10465,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -10930,7 +10930,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -11332,7 +11332,7 @@ Transform:
   m_GameObject: {fileID: 1440632380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -10.54, y: 0, z: 0}
   m_LocalScale: {x: 0.3, y: 0.4, z: 0.3}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12290,7 +12290,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1586125560
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14126,7 +14126,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -15139,7 +15139,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -15456,7 +15456,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 54
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
@@ -16206,7 +16206,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6395796329872065436, guid: 7695d788e3cc5e641883e102dece2756, type: 3}
       propertyPath: m_StoppingDistance
