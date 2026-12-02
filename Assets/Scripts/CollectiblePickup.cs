@@ -4,6 +4,8 @@ public class CollectiblePickup : MonoBehaviour
 {
     [SerializeField] ObjectiveType objectiveType;
 
+    [SerializeField] AudioSource pickupSound;
+
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
@@ -24,6 +26,8 @@ public class CollectiblePickup : MonoBehaviour
 
                 Destroy(gameObject);
             }
+
+            pickupSound.PlayOneShot(pickupSound.clip);
         }
     }
 }

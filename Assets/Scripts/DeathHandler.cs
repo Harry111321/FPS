@@ -23,5 +23,7 @@ public class DeathHandler : MonoBehaviour
         GetComponent<FirstPersonController>().enabled = false;
 
         GetComponent<StarterAssetsInputs>().cursorLocked = false;
+
+        GetComponentInChildren<Weapon>().StopShooting();
     }
 }

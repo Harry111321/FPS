@@ -18,6 +18,8 @@ public class Weapon : MonoBehaviour
     // Every layer except Weapons, so the gun's own colliders never block a shot.
     int shootMask;
 
+    bool isGameOver = false;
+
     [SerializeField] private AmmoType ammoType;
     [SerializeField] private Ammo ammo;
 
@@ -31,6 +33,8 @@ public class Weapon : MonoBehaviour
     [SerializeField] float hitEffectLifetime = 0.1f;
 
     [SerializeField] TextMeshProUGUI ammoText;
+
+    [SerializeField] AudioSource shootSound;
 
     // Runs once when the object loads.
     void Awake()
@@ -71,6 +75,11 @@ public class Weapon : MonoBehaviour
     // Runs once per frame.
     void Update()
     {
+        if (isGameOver)
+        {
+            return;
+        }
+
         DisplayAmmo();
 
         // WasPressedThisFrame() is true only on the frame the button goes down, so holding it won't repeat fire.
@@ -85,7 +94,7 @@ public class Weapon : MonoBehaviour
     void Shoot()
     {
         // Integrate ammo system
-        if(ammo.GetCurrentAmmo(ammoType)> 0)
+        if (ammo.GetCurrentAmmo(ammoType) > 0)
         {
             ProcessRaycast();
 
@@ -95,6 +104,7 @@ public class Weapon : MonoBehaviour
             ammo.ReduceCurrentAmmo(ammoType);
 
             // Play a "shoot" sound?
+            shootSound.PlayOneShot(shootSound.clip);
         }
 
     }
@@ -117,10 +127,10 @@ public class Weapon : MonoBehaviour
             // Hit effect for visual feedback
             CreateHitImpact(hit);
 
-            if(target == null)
-             {
-                 return;
-             }
+            if (target == null)
+            {
+                return;
+            }
 
             target.TakeDamage(damage);
         }
@@ -143,5 +153,10 @@ public class Weapon : MonoBehaviour
         int currentAmmo = ammo.GetCurrentAmmo(ammoType);
 
         ammoText.text = currentAmmo.ToString();
+    }
+
+    public void StopShooting()
+    {
+        isGameOver  = true;
     }
 }
