@@ -11,7 +11,7 @@ public class SceneLoader : MonoBehaviour
 
         Cursor.visible = false;
 
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void QuitGame()
