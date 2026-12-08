@@ -10470,7 +10470,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &941287965
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17433,7 +17433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1648898911
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19785,7 +19785,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectiblePickup
   objectiveType: 0
-  pickupSound: {fileID: 1847036745}
+  pickupSound: {fileID: 8300000, guid: b5dc67ff3e5839341a0f222d218245c7, type: 3}
 --- !u!65 &1847036739
 BoxCollider:
   m_ObjectHideFlags: 0

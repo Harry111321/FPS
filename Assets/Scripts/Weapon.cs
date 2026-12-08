@@ -20,6 +20,8 @@ public class Weapon : MonoBehaviour
 
     bool isGameOver = false;
 
+    bool playerwin = false;
+
     [SerializeField] private AmmoType ammoType;
     [SerializeField] private Ammo ammo;
 
@@ -76,6 +78,11 @@ public class Weapon : MonoBehaviour
     void Update()
     {
         if (isGameOver)
+        {
+            return;
+        }
+
+        if (playerwin)
         {
             return;
         }
@@ -158,5 +165,6 @@ public class Weapon : MonoBehaviour
     public void StopShooting()
     {
         isGameOver  = true;
+        playerwin = true;
     }
 }
