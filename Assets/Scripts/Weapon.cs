@@ -26,7 +26,7 @@ public class Weapon : MonoBehaviour
     //Amount of damage that the weapon will do to the enemy
     [SerializeField] private float damage = 30f;
 
-    [SerializeField] private ParticleSystem muzzleFlash;
+    [SerializeField] ParticleSystem muzzleFlash;
 
     [SerializeField] private GameObject hitEffect;
 

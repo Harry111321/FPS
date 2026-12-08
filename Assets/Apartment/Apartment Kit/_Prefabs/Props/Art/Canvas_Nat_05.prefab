@@ -139,6 +139,7 @@ GameObject:
   - component: {fileID: 5635263308394091214}
   - component: {fileID: 4194946682193896657}
   - component: {fileID: 9067723084848637211}
+  - component: {fileID: 7721834748711169988}
   m_Layer: 0
   m_Name: Canvas_Nat_05
   m_TagString: Untagged
@@ -240,3 +241,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.18743819, y: 1.6172165, z: 2.3291578}
   m_Center: {x: 0.09371877, y: 0, z: -0.000001013279}
+--- !u!114 &7721834748711169988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6058877711084350357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0

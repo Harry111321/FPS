@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3186851490324523958}
   - component: {fileID: 854856831555035004}
   - component: {fileID: 2562170859650953140}
+  - component: {fileID: 418517211151823622}
   m_Layer: 0
   m_Name: Fuel Tank
   m_TagString: Untagged
@@ -114,6 +115,24 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -384824820402883211, guid: f36175b40f4b9844ea403611edc07a38, type: 3}
+--- !u!114 &418517211151823622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1215395421967941289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0
 --- !u!1 &6620699784985778064
 GameObject:
   m_ObjectHideFlags: 0

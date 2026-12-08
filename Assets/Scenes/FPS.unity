@@ -628,7 +628,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1769772400217593367, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
       propertyPath: m_Name
-      value: Ammo_02
+      value: Assult Rifle ammo
       objectReference: {fileID: 0}
     - target: {fileID: 2711711086355948811, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
       propertyPath: m_LocalPosition.y
@@ -656,7 +656,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3475188255602446414, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 50.449
+      value: 50.9
       objectReference: {fileID: 0}
     - target: {fileID: 3475188255602446414, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
       propertyPath: m_LocalPosition.z
@@ -697,6 +697,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1769772400217593367, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2136315329}
+    - targetCorrespondingSourceObject: {fileID: 1769772400217593367, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2136315334}
   m_SourcePrefab: {fileID: 100100000, guid: a519f03aee53c45bebfe44df6939bd67, type: 3}
 --- !u!4 &94073940 stripped
 Transform:
@@ -4329,6 +4332,7 @@ GameObject:
   - component: {fileID: 417340995}
   - component: {fileID: 417340997}
   - component: {fileID: 417340996}
+  - component: {fileID: 417340998}
   m_Layer: 0
   m_Name: Battery Pickup
   m_TagString: Untagged
@@ -4366,7 +4370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatteryPickup
   restoreAngle: 70
-  addIntensity: 3
+  addIntensity: 90
 --- !u!65 &417340997
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4388,6 +4392,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.82644653, y: 1.2640991, z: 0.88897705}
   m_Center: {x: 0.037597656, y: 0.63274, z: -0.002632141}
+--- !u!114 &417340998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 417340993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0
 --- !u!1001 &418395552
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6579,7 +6601,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3111123709821073303, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
       propertyPath: m_Name
-      value: Ammo_00
+      value: Pistol ammo
       objectReference: {fileID: 0}
     - target: {fileID: 6795194872421221103, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
       propertyPath: m_LocalScale.x
@@ -6599,7 +6621,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6795194872421221103, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 51.001
+      value: 51.2
       objectReference: {fileID: 0}
     - target: {fileID: 6795194872421221103, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6640,6 +6662,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3111123709821073303, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1807811723}
+    - targetCorrespondingSourceObject: {fileID: 3111123709821073303, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1807811728}
   m_SourcePrefab: {fileID: 100100000, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
 --- !u!1 &625202001
 GameObject:
@@ -10445,7 +10470,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &941287965
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14926,7 +14951,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6273954348158240993, guid: 034a790e51efb8c42af98f9b7728dfe6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.0763054
+      value: -4.47
       objectReference: {fileID: 0}
     - target: {fileID: 6273954348158240993, guid: 034a790e51efb8c42af98f9b7728dfe6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -17408,7 +17433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1648898911
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17644,7 +17669,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4731781016042330, guid: 4f9e8d17d08a3d346909d5dc0f404d80, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.6136627
+      value: -4.37
       objectReference: {fileID: 0}
     - target: {fileID: 4731781016042330, guid: 4f9e8d17d08a3d346909d5dc0f404d80, type: 3}
       propertyPath: m_LocalPosition.z
@@ -17856,7 +17881,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6273954348158240993, guid: 034a790e51efb8c42af98f9b7728dfe6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.0763054
+      value: -3.333
       objectReference: {fileID: 0}
     - target: {fileID: 6273954348158240993, guid: 034a790e51efb8c42af98f9b7728dfe6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -19067,6 +19092,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
   ammoAmount: 10
   ammoType: 1
+--- !u!114 &1806159982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1806159976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0
 --- !u!1 &1807811722 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3111123709821073303, guid: e43b9a471c8274a8fac6ae35c666fd0b, type: 3}
@@ -19086,6 +19129,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
   ammoAmount: 45
   ammoType: 2
+--- !u!114 &1807811728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1807811722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0
 --- !u!1001 &1810190960
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19096,7 +19157,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 291931938240850480, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
       propertyPath: m_Name
-      value: Ammo_01
+      value: Shotgun ammo
       objectReference: {fileID: 0}
     - target: {fileID: 4223488449671717163, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
       propertyPath: m_LocalScale.x
@@ -19116,7 +19177,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4223488449671717163, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 50.56
+      value: 51.07
       objectReference: {fileID: 0}
     - target: {fileID: 4223488449671717163, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
       propertyPath: m_LocalPosition.z
@@ -19169,6 +19230,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 291931938240850480, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1806159977}
+    - targetCorrespondingSourceObject: {fileID: 291931938240850480, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1806159982}
   m_SourcePrefab: {fileID: 100100000, guid: ee95ecdc143c946fdac8b8c458b70983, type: 3}
 --- !u!1001 &1818714052
 PrefabInstance:
@@ -22419,7 +22483,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1423723392088789992, guid: 0bb0235386000d5498a4c894bd92c757, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.020664
+      value: -3.96
       objectReference: {fileID: 0}
     - target: {fileID: 1423723392088789992, guid: 0bb0235386000d5498a4c894bd92c757, type: 3}
       propertyPath: m_LocalPosition.z
@@ -22570,6 +22634,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
   ammoAmount: 30
   ammoType: 0
+--- !u!114 &2136315334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2136315328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d46e9c4b3a5371409a7bbd43cf6518d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BobAndRotate
+  yOffset: 0
+  bobbingSpeed: 1
+  upDownDifference: 0.2
+  xRotationSpeed: 0
+  yRotationSpeed: 20
+  zRotationSpeed: 0
 --- !u!1001 &2138457285
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22998,6 +23080,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1191158356291827467, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2541953596303343420, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: ammoSlots.Array.data[0].ammoAmount
       value: 0
@@ -23024,7 +23110,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2720461810809772479, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: SprintSpeed
-      value: 5
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 2775382376994516481, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: fpsCamera
@@ -23042,6 +23128,14 @@ PrefabInstance:
       propertyPath: gameOverUi
       value: 
       objectReference: {fileID: 1648898913}
+    - target: {fileID: 3276901915473720230, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3278136670988693170, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4055251773472500550, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: m_LocalPosition.x
       value: 189.06
@@ -23087,6 +23181,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8997996947085422563}
     - target: {fileID: 4566004541901041628, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: range
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4566004541901041628, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: damage
       value: 40
       objectReference: {fileID: 0}
@@ -23106,6 +23204,10 @@ PrefabInstance:
       propertyPath: shootSound
       value: 
       objectReference: {fileID: 1450843581}
+    - target: {fileID: 5412859172843173231, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: lightDecay
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 6336937411233460712, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: m_Name
       value: Player
@@ -23114,6 +23216,10 @@ PrefabInstance:
       propertyPath: playerHitSound
       value: 
       objectReference: {fileID: 8997996947085422572}
+    - target: {fileID: 7686313200042193194, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: sprint
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7912127684896044415, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: FPCamera
       value: 
@@ -23130,6 +23236,10 @@ PrefabInstance:
       propertyPath: ammo
       value: 
       objectReference: {fileID: 8997996947085422563}
+    - target: {fileID: 8412151591119070231, guid: 004de83ea9c30954698e403bca490891, type: 3}
+      propertyPath: range
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 8412151591119070231, guid: 004de83ea9c30954698e403bca490891, type: 3}
       propertyPath: damage
       value: 15
