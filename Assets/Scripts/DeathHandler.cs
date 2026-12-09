@@ -4,6 +4,8 @@ using StarterAssets;
 public class DeathHandler : MonoBehaviour
 {
     [SerializeField] Canvas gameOverUi;
+
+    [SerializeField] GameAudioManager audioManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
@@ -25,5 +27,7 @@ public class DeathHandler : MonoBehaviour
         GetComponent<StarterAssetsInputs>().cursorLocked = false;
 
         GetComponentInChildren<Weapon>().StopShooting();
+
+        audioManager.PlayGameOverMusic();
     }
 }

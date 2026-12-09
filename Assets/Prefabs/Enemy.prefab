@@ -96,8 +96,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   target: {fileID: 0}
-  chaseRange: 9
-  turnSpeed: 5
+  chaseRange: 12
+  turnSpeed: 8
 --- !u!95 &250892422358440570
 Animator:
   serializedVersion: 7

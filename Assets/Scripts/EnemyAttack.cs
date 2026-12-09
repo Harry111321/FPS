@@ -5,7 +5,7 @@ public class EnemyAttack : MonoBehaviour
 {
     PlayerHealth target;
 
-    [SerializeField] float damage = 40f;
+    [SerializeField] int damage = 40;
 
     void Start()
     {

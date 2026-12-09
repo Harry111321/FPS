@@ -25,6 +25,8 @@ public class ObjectiveManager : MonoBehaviour
 
     [SerializeField] GameObject victoryPanel;
 
+    [SerializeField] GameAudioManager audioManager;
+
     bool gameWon = false;
 
     void Start()
@@ -84,7 +86,9 @@ public class ObjectiveManager : MonoBehaviour
     void CheckAllObjectivesComplete()
     {
         if (gameWon)
+        {
             return;
+        }
 
         foreach (Objective objective in objectives)
         {
@@ -96,6 +100,8 @@ public class ObjectiveManager : MonoBehaviour
 
         // All objectives completed!
         gameWon = true;
+
+        audioManager.PlayVictoryMusic();
 
         Debug.Log("YOU WIN!");
 
