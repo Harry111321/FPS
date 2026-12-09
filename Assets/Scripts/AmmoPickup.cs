@@ -5,6 +5,8 @@ public class AmmoPickup : MonoBehaviour
     [SerializeField] int ammoAmount = 5;
     [SerializeField] AmmoType ammoType;
 
+    [SerializeField] AudioClip pickupSound;
+
     // Runs when something enters this object's trigger collider.
     void OnTriggerEnter(Collider other)
     {
@@ -18,6 +20,11 @@ public class AmmoPickup : MonoBehaviour
             ammo.IncreaseCurrentAmmo(ammoType, ammoAmount);
             // Remove the pickup so it can only be collected once.
             Destroy(gameObject);
+
+            if (pickupSound != null)
+            {
+                AudioSource.PlayClipAtPoint(pickupSound, transform.position);
+            }
         }
     }
 }
