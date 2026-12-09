@@ -109,7 +109,7 @@ Material:
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _ScreenIntensity: 4
+    - _ScreenIntensity: 7
     - _ScreenPower: 5
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
